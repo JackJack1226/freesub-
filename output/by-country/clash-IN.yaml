@@ -15,7 +15,7 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇮🇳 印度 (India) 02 - xiaohe
   server: 194.61.31.126
   port: 2053
@@ -29,46 +29,6 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 03 - xiaohe
-  server: 13.140.56.100
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 04 - xiaohe
-  server: wallweb-f078.shipzo.tech
-  port: 443
-  udp: true
-  type: vless
-  uuid: 781d1198-acd2-4aa9-a823-6452b469a330
-  tls: true
-  servername: wallweb-f078.shipzo.tech
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: wallweb-f078.shipzo.tech
-- name: 🇮🇳 印度 (India) 05 - xiaohe
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  udp: true
-  type: vless
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-- name: 🇮🇳 印度 (India) 06 - xiaohe
   server: img2.plumstatic.com
   port: 443
   udp: true
@@ -81,8 +41,8 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: 🇮🇳 印度 (India) 07 - xiaohe
-  server: 172.67.209.246
+- name: 🇮🇳 印度 (India) 04 - xiaohe
+  server: 104.21.75.4
   port: 443
   udp: true
   type: vless
@@ -95,7 +55,7 @@ proxies:
     path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
     headers:
       Host: rezblheru5ds.8cznx9eeukls.workers.dev
-- name: 🇮🇳 印度 (India) 08 - xiaohe
+- name: 🇮🇳 印度 (India) 05 - xiaohe
   server: 152.67.8.205
   port: 80
   udp: true
@@ -106,7 +66,18 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇮🇳 印度 (India) 09 - xiaohe
+- name: 🇮🇳 印度 (India) 06 - xiaohe
+  server: 13.140.56.100
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
+- name: 🇮🇳 印度 (India) 07 - xiaohe
   server: 172.105.39.124
   port: 7002
   udp: true
@@ -125,8 +96,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 05 - xiaohe
   - 🇮🇳 印度 (India) 06 - xiaohe
   - 🇮🇳 印度 (India) 07 - xiaohe
-  - 🇮🇳 印度 (India) 08 - xiaohe
-  - 🇮🇳 印度 (India) 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -139,7 +108,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 05 - xiaohe
   - 🇮🇳 印度 (India) 06 - xiaohe
   - 🇮🇳 印度 (India) 07 - xiaohe
-  - 🇮🇳 印度 (India) 08 - xiaohe
-  - 🇮🇳 印度 (India) 09 - xiaohe
 rules:
 - MATCH,PROXIES
