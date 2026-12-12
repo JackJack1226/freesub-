@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 奥地利 (Austria) 01 - xiaohe
-  server: leviko-at8730.shopingggg.ir
+  server: 82.110.60.9
   port: 19999
   udp: true
   type: ss
@@ -19,7 +19,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
 - name: 🇦🇹 奥地利 (Austria) 03 - xiaohe
-  server: 154.47.19.225
+  server: leviko-at5939.shopingggg.ir
   port: 1270
   udp: true
   type: vmess
