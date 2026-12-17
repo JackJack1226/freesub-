@@ -6,7 +6,7 @@
     {
       "type": "vmess",
       "tag": "🇨🇳 CN 01 (家宽) - xiaohe",
-      "server": "guangzhou.ednovas.life",
+      "server": "27.42.148.3",
       "server_port": 22222,
       "uuid": "eaaef743-5189-4ccb-bbe4-912a35cc5669",
       "security": "auto"
