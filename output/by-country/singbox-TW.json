@@ -48,18 +48,6 @@
     {
       "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
-      "server": "103.115.109.49",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "https://t.me/wangcai2",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
       "server": "160.187.100.109",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
@@ -70,36 +58,26 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
-      "server": "136.176.200.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "hysteria2",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
+      "server": "103.115.109.49",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "https",
+        "insecure": true
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe",
-      "server": "zhilegelian2.bpca2026.top",
-      "server_port": 443,
-      "password": "426c7116-e852-419a-96da-2a431e965134",
-      "tls": {
-        "enabled": true,
-        "server_name": "zhilegelian2.bpca2026.top",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
+      "server": "156.245.236.104",
+      "server_port": 59317,
+      "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
       "transport": {
         "type": "ws",
-        "path": "/images"
+        "path": "/adac6223"
       }
     },
     {
@@ -113,8 +91,7 @@
         "🇹🇼 中国台湾 (Taiwan) 04 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe"
+        "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe"
       ]
     },
     {
@@ -127,8 +104,7 @@
         "🇹🇼 中国台湾 (Taiwan) 04 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe"
+        "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

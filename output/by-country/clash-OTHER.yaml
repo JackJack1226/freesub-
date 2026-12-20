@@ -5,38 +5,52 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 104.18.0.1
-  port: 2052
+  server: nl2-cf.manicoder.ir
+  port: 443
   udp: true
   type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  ws-opts:
-    path: /rain1226
+  uuid: 26e32143-1d5a-411f-900a-4609300c4f1f
+  tls: true
+  servername: nl2-cf.manicoder.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /qqBV1VN6xIWqXkG0XXU4h
     headers:
-      Host: eu02.123450908.xyz
+      Host: nl2-cf.manicoder.ir
 - name: 🌐 其他地区 (Other) 02 - xiaohe
-  server: 104.18.0.1
-  port: 2052
+  server: 172.67.84.174
+  port: 8443
   udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /lMnsZUN4/
     headers:
-      Host: eu02.123450908.xyz
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 03 - xiaohe
-  server: 104.18.0.1
-  port: 2052
+  server: 188.114.96.3
+  port: 443
   udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /ws
     headers:
-      Host: eu02.123450908.xyz
+      Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 04 - xiaohe
   server: 104.18.0.1
   port: 80
@@ -51,16 +65,13 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 05 - xiaohe
-  server: 104.27.0.1
-  port: 443
+  server: 104.16.0.1
+  port: 80
   udp: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
   network: ws
   ws-opts:
     path: /ws
