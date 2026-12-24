@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "168.222.66.9",
+      "server": "168.222.66.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-      "server": "168.222.66.18",
+      "server": "168.222.66.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -31,7 +31,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -64,25 +64,40 @@
     {
       "type": "trojan",
       "tag": "🇹🇷 土耳其 (Turkey) 05 - xiaohe",
-      "server": "sclass-01.catcat321.com",
-      "server_port": 20018,
-      "password": "b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9",
+      "server": "sclass-c2.catcat321.com",
+      "server_port": 20017,
+      "password": "40a8a71b-91d3-4b63-9907-5e12ad2259c1",
       "tls": {
         "enabled": true,
         "server_name": "hk.catxstar.com",
-        "insecure": false
+        "insecure": true
       }
     },
     {
       "type": "trojan",
       "tag": "🇹🇷 土耳其 (Turkey) 06 - xiaohe",
-      "server": "152.175.12.244",
-      "server_port": 55619,
-      "password": "2c9c8720-b76c-4249-a4dc-612732d6a469",
+      "server": "sclass-01.catcat321.com",
+      "server_port": 20018,
+      "password": "40a8a71b-91d3-4b63-9907-5e12ad2259c1",
       "tls": {
         "enabled": true,
-        "server_name": "www.biliimg.com",
+        "server_name": "hk.catxstar.com",
         "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇷 土耳其 (Turkey) 07 - xiaohe",
+      "server": "153.52.92.229",
+      "server_port": 11652,
+      "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "SwagMeli",
+        "headers": {
+          "Host": "SwagMeli"
+        }
       }
     },
     {
@@ -95,7 +110,8 @@
         "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
         "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
         "🇹🇷 土耳其 (Turkey) 05 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 06 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 06 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 07 - xiaohe"
       ]
     },
     {
@@ -107,7 +123,8 @@
         "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
         "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
         "🇹🇷 土耳其 (Turkey) 05 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 06 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 06 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 07 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
